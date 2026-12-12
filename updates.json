@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.7.1",
+    "date": "2026-12-12",
+    "items": [
+      "Enabled/Disabled dos cards bem legiveis: faixa tinta, ponto e texto lima, sem sombra na fonte",
+      "Pilulas ativas (Mods/categorias) e Edit HUD layout em tinta com borda e texto lima"
+    ]
+  },
+  {
     "version": "1.7.0",
     "date": "2026-12-12",
     "items": [

@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
-  "sha256": "067100fca06ad596dc5c185185587608b6ad06f5d2cbc7b3ee7fe99c455799a7",
-  "notes": "HUD e menu do Shift direito redesenhados no visual do launcher: tinta azulada chapada, lima so no detalhe, armor com barrinha de durabilidade e effects em uma linha."
+  "version": "1.7.1",
+  "sha256": "9c610fc3e3314f31c559385ab248d89df33580c98399af3589bcd79ad687035d",
+  "notes": "Enabled legivel no menu do Shift direito: faixa tinta com ponto e texto lima, sem sombra na fonte; pilulas ativas e Edit HUD layout em tinta com texto lima."
 }
