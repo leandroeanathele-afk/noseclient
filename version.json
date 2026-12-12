@@ -1,5 +1,5 @@
 {
-  "version": "1.6.1",
-  "sha256": "b9b89d9ed88e35e4bfa2670ee58d04b0b0ceff5ae7233f312753ae16db21ce0a",
-  "notes": "Correcao do download de atualizacao: ignora cache velho do GitHub e, se o arquivo nao conferir, baixa de novo sozinho (ate 3 tentativas)."
+  "version": "1.7.0",
+  "sha256": "067100fca06ad596dc5c185185587608b6ad06f5d2cbc7b3ee7fe99c455799a7",
+  "notes": "HUD e menu do Shift direito redesenhados no visual do launcher: tinta azulada chapada, lima so no detalhe, armor com barrinha de durabilidade e effects em uma linha."
 }

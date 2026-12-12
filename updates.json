@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.7.0",
+    "date": "2026-12-12",
+    "items": [
+      "HUDs novos no visual do launcher: pilulas tinta translucidas, lima so no detalhe",
+      "Armor HUD com barrinha de durabilidade em cada peca (vermelha no alerta)",
+      "Effects HUD em uma linha: icone, nome e tempo alinhado a direita",
+      "Menu do Shift direito redesenhado: limpo, chapado, cards com estado em ponto lima",
+      "Scoreboard e nametag no mesmo visual tinta/lima"
+    ]
+  },
+  {
     "version": "1.6.1",
     "date": "2026-12-12",
     "items": [
