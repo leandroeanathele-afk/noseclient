@@ -1,5 +1,5 @@
 {
-  "version": "1.12.1",
-  "sha256": "a61218de260261c0e8b09b9856bcbb3f6f44b8610b4edc75bb66b2c2147d6469",
-  "notes": "Correcao do lag: inventario centralizado refeito sem coremod, custo zero fora do inventario"
+  "version": "1.12.2",
+  "sha256": "dd7782955638c968f670849ff35a2b2550db4ac3c9f737f145ee1d0de4cf9d6d",
+  "notes": "Inventario centralizado removido totalmente pra teste de FPS; inventario volta 100% vanilla"
 }

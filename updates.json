@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.12.2",
+    "date": "2026-12-12",
+    "items": [
+      "Inventario centralizado removido totalmente (toggle e codigo) pra teste de FPS: inventario volta 100% vanilla, com a lista de efeitos e o deslocamento com pocao",
+      "Se o FPS voltar ao normal, o culpado era ele; se continuar travado em 120, e limite (VSync/Max FPS) ou outra coisa - conta pra gente"
+    ]
+  },
+  {
     "version": "1.12.1",
     "date": "2026-12-12",
     "items": [
