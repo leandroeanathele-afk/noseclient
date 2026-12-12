@@ -1,5 +1,5 @@
 {
-  "version": "1.7.2",
-  "sha256": "88b0a1175b08d1b0a48fd50a3906a2626b03268837145d5bb744e3a7a7b16804",
-  "notes": "Armor e Effects de volta ao visual anterior: Armor sem a barrinha verde (icone + numero) e Effects com icone, nome e tempo embaixo, como era."
+  "version": "1.7.3",
+  "sha256": "50135fed0ff3300126d9f287621c55e799485ef556068f57a039575267ef12b9",
+  "notes": "Icones dos cards do Shift direito dentro do card, sem vazar pela borda. Janela do autoclicker no visual tinta/lima do launcher: limpa, abas e switches com estados obvios, status LIGADO/DESLIGADO claro."
 }

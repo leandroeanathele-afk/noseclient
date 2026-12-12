@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.7.3",
+    "date": "2026-12-12",
+    "items": [
+      "Menu do Shift direito: icone e slot dentro do card, sem vazar pela borda de cima",
+      "Autoclicker no visual tinta/lima do launcher: interface limpa, abas Clicker/PvP/Macros/Ajustes e switches com estado obvio",
+      "Status do autoclicker bem claro: pilula LIGADO em lima / DESLIGADO em vermelho, com CPS real"
+    ]
+  },
+  {
     "version": "1.7.2",
     "date": "2026-12-12",
     "items": [
