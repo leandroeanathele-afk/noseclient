@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.5.0",
+    "date": "2026-12-12",
+    "items": [
+      "Novo visual estilo CM no launcher: preto e laranja, nick em destaque e botao JOGAR gigante",
+      "Menu do Shift direito redesenhado no mesmo visual, com cards e opcoes mais limpos",
+      "HUDs (armor, effects, CPS, FPS, scoreboard e nametag) com fundo arredondado e acento laranja"
+    ]
+  },
+  {
     "version": "1.4.0",
     "date": "2026-12-12",
     "items": [
