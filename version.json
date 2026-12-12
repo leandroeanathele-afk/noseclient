@@ -1,5 +1,5 @@
 {
-  "version": "1.8.1",
-  "sha256": "6a157177807c2f4625808266eca91eb85093f33ef62be50aac90f69729f22d87",
-  "notes": "Logo MINECRAFT padrao de volta na tela inicial, com splash amarelo igual ao vanilla. Fundo tinta clean e botoes arredondados continuam."
+  "version": "1.8.2",
+  "sha256": "e72ae78d4140165777fdc7178f568b6adeca29a0280252e20155271b63ebfbc8",
+  "notes": "Nome NoseClient com N e C maiusculos no launcher, menu Shift direito, autoclicker e tela inicial. Ponto lima e visual tinta/lima iguais."
 }

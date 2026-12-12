@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.8.2",
+    "date": "2026-12-12",
+    "items": [
+      "Nome NoseClient com N e C maiusculos: launcher, menu do Shift direito, janela do autoclicker (NoseClicker) e rodape da tela inicial",
+      "Ponto lima e visual tinta/lima continuam iguais; pastas, configs e contas nao mudam"
+    ]
+  },
+  {
     "version": "1.8.1",
     "date": "2026-12-12",
     "items": [
