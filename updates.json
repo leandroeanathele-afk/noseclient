@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.12.4",
+    "date": "2026-12-12",
+    "items": [
+      "Inventario centralizado corrigido: com efeito de pocao ele abre e fica no centro, sem piscar nem deslizar pro lado (voltou o sistema original que funcionava certo)",
+      "Toggle nas Options do Old Animations e sua config continuam iguais; VBO sempre ligado ao jogar tambem continua",
+      "Fecha o Minecraft por completo antes de atualizar/reabrir, senao o mod antigo continua carregado"
+    ]
+  },
+  {
     "version": "1.12.3",
     "date": "2026-12-12",
     "items": [

@@ -1,5 +1,5 @@
 {
-  "version": "1.12.3",
-  "sha256": "272f42948ab53da771dda7147d54d360d78c51008b0f399c4388e6f1b14e0428",
-  "notes": "VBO sempre ligado ao jogar (era ele que travava o FPS em 120) e inventario centralizado de volta no Old Animations"
+  "version": "1.12.4",
+  "sha256": "ef064825c5f7efec32462d24580614ebf712bbfc4003c41b0bdeb8ce4e6f65c9",
+  "notes": "Inventario centralizado corrigido: fica no centro sem piscar nem deslizar pro lado com efeito de pocao"
 }
