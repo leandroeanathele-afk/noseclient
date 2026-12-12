@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
-  "sha256": "3ea5912c0081833eaf387ccf4509d7d44b0d03f45f43ec9edfce9aae3bc3387b",
-  "notes": "Visual novo do zero, identidade propria do NoseClient: tinta azulada e lima no launcher, menu do Shift direito e HUDs. Selecoes bem visiveis."
+  "version": "1.6.1",
+  "sha256": "b9b89d9ed88e35e4bfa2670ee58d04b0b0ceff5ae7233f312753ae16db21ce0a",
+  "notes": "Correcao do download de atualizacao: ignora cache velho do GitHub e, se o arquivo nao conferir, baixa de novo sozinho (ate 3 tentativas)."
 }

@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.6.1",
+    "date": "2026-12-12",
+    "items": [
+      "Correcao do erro ao atualizar (arquivo baixado nao conferia por cache velho do GitHub)",
+      "Download da atualizacao agora ignora cache e tenta de novo sozinho se nao conferir"
+    ]
+  },
+  {
     "version": "1.6.0",
     "date": "2026-12-12",
     "items": [
