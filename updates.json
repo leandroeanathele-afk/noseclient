@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.11.0",
+    "date": "2026-12-12",
+    "items": [
+      "Old Animations ganhou Inventario centralizado (ligado por padrao): o inventario fica sempre no centro da tela mesmo com efeito de pocao, sem deslocar pro canto",
+      "A lista vanilla de efeitos dentro do inventario nao aparece mais (o Effects HUD ja mostra); desliga nas Options do Old Animations pra voltar ao vanilla"
+    ]
+  },
+  {
     "version": "1.10.0",
     "date": "2026-12-12",
     "items": [

@@ -1,5 +1,5 @@
 {
-  "version": "1.10.0",
-  "sha256": "41467ece580ebe4f343196dc6ac6ea53ce590db4cea9c7920b10ff3e58978d1d",
-  "notes": "Hit Color novo (cor do flash de dano) e primeira vez so com Armor, Effects e Keystrokes ligados"
+  "version": "1.11.0",
+  "sha256": "cd73c27605481ed838679880b687c794f5389db278acdfdce9bae61ac8455fb4",
+  "notes": "Old Animations: inventario sempre centralizado mesmo com efeito de pocao"
 }
