@@ -1,5 +1,5 @@
 {
-  "version": "1.3.1",
-  "sha256": "7550f915810c5b7a1afe63ceec00393c17f1ee48f552f7cdb2a2a114b34069ec",
-  "notes": "Correcao do erro de arquivo em uso ao jogar, do Fast Render voltando OFF e launcher fecha junto com o Minecraft."
+  "version": "1.4.0",
+  "sha256": "7e0fdefd55224f78577c666edae37e9d98853ad2463b25335505d349b4f375a4",
+  "notes": "CPS conta os cliques do autoclicker e mostra esquerdo/direito 10 / 10 configuravel."
 }
