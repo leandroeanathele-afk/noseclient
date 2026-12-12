@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.12.0",
+    "date": "2026-12-12",
+    "items": [
+      "Otimizacao geral (check completo): HUDs, Scoreboard, Nametag e menu Shift direito desenhando com muito menos custo por frame (caches e desenho agrupado), FPS mais estavel em PC fraco",
+      "Autoclicker mais leve: ligado ou desligado gasta bem menos CPU e nao compete com o jogo; CPS exato e protecoes iguais",
+      "Launcher mais rapido: voltar pra janela nao repete scans pesados, JOGAR usa o jogo ja instalado sem esperar a rede (funciona offline), recursos faltantes baixam em paralelo",
+      "Flags do Java ajustadas pro client (sem dimensionamento de servidor) e correcoes de estado grafico (Block Overlay/Nametag)",
+      "Visual, comportamento e sua config salva: nada muda"
+    ]
+  },
+  {
     "version": "1.11.0",
     "date": "2026-12-12",
     "items": [

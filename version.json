@@ -1,5 +1,5 @@
 {
-  "version": "1.11.0",
-  "sha256": "cd73c27605481ed838679880b687c794f5389db278acdfdce9bae61ac8455fb4",
-  "notes": "Old Animations: inventario sempre centralizado mesmo com efeito de pocao"
+  "version": "1.12.0",
+  "sha256": "2b36de1cb6ae533ac3b8db4fa5454d1dd17b660de50afcd16fb2279b63b509b0",
+  "notes": "Otimizacao geral: HUDs/menu/autoclicker mais leves, launcher mais rapido, FPS mais estavel"
 }
