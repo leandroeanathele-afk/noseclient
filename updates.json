@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.8.0",
+    "date": "2026-12-12",
+    "items": [
+      "Tela inicial nova no visual do NoseClient: fundo tinta clean, wordmark noseclient com ponto lima e botoes arredondados",
+      "Opcoes e submenus (video/OptiFine, controles, idioma, pacotes) no mesmo visual tinta/lima, sem fundo de terra",
+      "Botoes, sliders e campos de todas as telas (multiplayer, pausa, mods) arredondados tinta com hover lima",
+      "Inventario e Esc em jogo continuam com fundo transparente, como antes"
+    ]
+  },
+  {
     "version": "1.7.3",
     "date": "2026-12-12",
     "items": [

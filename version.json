@@ -1,5 +1,5 @@
 {
-  "version": "1.7.3",
-  "sha256": "50135fed0ff3300126d9f287621c55e799485ef556068f57a039575267ef12b9",
-  "notes": "Icones dos cards do Shift direito dentro do card, sem vazar pela borda. Janela do autoclicker no visual tinta/lima do launcher: limpa, abas e switches com estados obvios, status LIGADO/DESLIGADO claro."
+  "version": "1.8.0",
+  "sha256": "6e9ac0e5d56c7759f65c5e0ed7f07dad86d7b790fc87d724dd085ba5fde83478",
+  "notes": "Tela inicial e Opcoes no visual clean do NoseClient (tinta/lima): fundo tinta, wordmark noseclient, botoes arredondados em todas as telas."
 }
