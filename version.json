@@ -1,5 +1,5 @@
 {
-  "version": "1.12.4",
-  "sha256": "ef064825c5f7efec32462d24580614ebf712bbfc4003c41b0bdeb8ce4e6f65c9",
-  "notes": "Inventario centralizado corrigido: fica no centro sem piscar nem deslizar pro lado com efeito de pocao"
+  "version": "1.13.0",
+  "sha256": "f2fc7228b8bdb7427c6cb49a5e119ffd65854d4241c8014a132c616a80b81b33",
+  "notes": "Suporte a LiteLoader + mods .litemod (ex.: MacroKey da CraftLandia): baixe o LiteLoader 1.8.9 e o .litemod, o launcher detecta em Downloads e instala sozinho"
 }

@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.13.0",
+    "date": "2026-12-12",
+    "items": [
+      "Suporte a LiteLoader junto do Forge: toggle 'Usar LiteLoader' no launcher, igual ao OptiFine",
+      "Baixe o LiteLoader 1.8.9 no site oficial (botao no launcher) e o MacroKey (.litemod): o launcher detecta os dois na pasta Downloads e instala sozinho em mods/1.8.9",
+      "Sem LiteLoader o jogo abre igual sempre; desmarcar o toggle guarda o jar sem apagar nada",
+      "Fecha o Minecraft por completo antes de atualizar/reabrir, senao o mod antigo continua carregado"
+    ]
+  },
+  {
     "version": "1.12.4",
     "date": "2026-12-12",
     "items": [
