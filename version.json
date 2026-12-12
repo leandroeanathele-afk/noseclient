@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
-  "sha256": "901b50daad8e92c6c2b0adda35a805c1996ea2c9355bddda12f771e0eb0c6da5",
-  "notes": "Pasta .minecraft igual ao launcher original, seletor de versoes da pasta versions e visual novo mais clean."
+  "version": "1.3.0",
+  "sha256": "968d37fcd6a180514c12d05a31a6ffb47c3f88774769898243f1bfe6d394baed",
+  "notes": "Instalar versoes direto pelo launcher, igual ao original: lista oficial da Mojang com busca e filtro."
 }
