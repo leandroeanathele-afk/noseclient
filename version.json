@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
-  "sha256": "df6030d6e9f71b063f84b33db92ef25ea551dd1743787108b890be4782b3a798",
-  "notes": "Novo visual clean preto/laranja no launcher e no Shift direito, com area de novidades."
+  "version": "1.1.1",
+  "sha256": "37a0f5364086a54a29f045a5ef7f6f538455c49a15412c16f9447038867bca52",
+  "notes": "Verificacao de atualizacao manual no rodape e diagnostico da checagem."
 }

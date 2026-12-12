@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.1.1",
+    "date": "2026-12-12",
+    "items": [
+      "Verificacao de atualizacao manual clicando em Verificar atualizacoes no rodape",
+      "Diagnostico da checagem de atualizacao (update-check.log) e busca reserva pela API do GitHub"
+    ]
+  },
+  {
     "version": "1.1.0",
     "date": "2026-12-12",
     "items": [
