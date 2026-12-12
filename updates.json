@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.12.3",
+    "date": "2026-12-12",
+    "items": [
+      "Achado o culpado do FPS travado em 120: era o VBO desativado. Agora o launcher garante o VBO ligado toda vez que voce clica JOGAR na 1.8.9 PvP, sem mexer no resto da sua config",
+      "Inventario centralizado de volta nas Options do Old Animations (ligado por padrao): inventario sempre no centro mesmo com efeito de pocao, sem custo de FPS",
+      "Fecha o Minecraft por completo antes de atualizar/reabrir, senao o mod antigo continua carregado"
+    ]
+  },
+  {
     "version": "1.12.2",
     "date": "2026-12-12",
     "items": [

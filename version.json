@@ -1,5 +1,5 @@
 {
-  "version": "1.12.2",
-  "sha256": "dd7782955638c968f670849ff35a2b2550db4ac3c9f737f145ee1d0de4cf9d6d",
-  "notes": "Inventario centralizado removido totalmente pra teste de FPS; inventario volta 100% vanilla"
+  "version": "1.12.3",
+  "sha256": "272f42948ab53da771dda7147d54d360d78c51008b0f399c4388e6f1b14e0428",
+  "notes": "VBO sempre ligado ao jogar (era ele que travava o FPS em 120) e inventario centralizado de volta no Old Animations"
 }
