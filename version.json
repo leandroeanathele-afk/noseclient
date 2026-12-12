@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0",
-  "sha256": "140418c62a2bbf293a58b062366dc3cfc605b1472d78f30a330ba906b71cc478",
-  "notes": "Novo visual estilo CM: launcher, menu do Shift direito e HUDs redesenhados em preto e laranja, bem clean."
+  "version": "1.6.0",
+  "sha256": "3ea5912c0081833eaf387ccf4509d7d44b0d03f45f43ec9edfce9aae3bc3387b",
+  "notes": "Visual novo do zero, identidade propria do NoseClient: tinta azulada e lima no launcher, menu do Shift direito e HUDs. Selecoes bem visiveis."
 }

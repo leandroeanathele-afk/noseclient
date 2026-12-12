@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.6.0",
+    "date": "2026-12-12",
+    "items": [
+      "Visual novo do zero, identidade propria: tinta azulada e lima, limpo e leve",
+      "Menu do Shift direito e HUDs no mesmo visual novo",
+      "Checkbox e radio mostram o estado de verdade: ligado lima com check escuro",
+      "Novidades sem a barra de rolagem branca: rola na rodinha do mouse"
+    ]
+  },
+  {
     "version": "1.5.0",
     "date": "2026-12-12",
     "items": [
