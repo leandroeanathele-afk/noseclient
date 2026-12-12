@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.8.1",
+    "date": "2026-12-12",
+    "items": [
+      "Logo MINECRAFT padrao de volta na tela inicial, com splash amarelo girando igual ao vanilla",
+      "Fundo tinta clean, botoes arredondados e Opcoes no tema tinta/lima continuam como na v1.8.0"
+    ]
+  },
+  {
     "version": "1.8.0",
     "date": "2026-12-12",
     "items": [

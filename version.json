@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
-  "sha256": "6e9ac0e5d56c7759f65c5e0ed7f07dad86d7b790fc87d724dd085ba5fde83478",
-  "notes": "Tela inicial e Opcoes no visual clean do NoseClient (tinta/lima): fundo tinta, wordmark noseclient, botoes arredondados em todas as telas."
+  "version": "1.8.1",
+  "sha256": "6a157177807c2f4625808266eca91eb85093f33ef62be50aac90f69729f22d87",
+  "notes": "Logo MINECRAFT padrao de volta na tela inicial, com splash amarelo igual ao vanilla. Fundo tinta clean e botoes arredondados continuam."
 }
