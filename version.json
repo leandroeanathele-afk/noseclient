@@ -1,5 +1,5 @@
 {
-  "version": "1.12.0",
-  "sha256": "2b36de1cb6ae533ac3b8db4fa5454d1dd17b660de50afcd16fb2279b63b509b0",
-  "notes": "Otimizacao geral: HUDs/menu/autoclicker mais leves, launcher mais rapido, FPS mais estavel"
+  "version": "1.12.1",
+  "sha256": "a61218de260261c0e8b09b9856bcbb3f6f44b8610b4edc75bb66b2c2147d6469",
+  "notes": "Correcao do lag: inventario centralizado refeito sem coremod, custo zero fora do inventario"
 }
