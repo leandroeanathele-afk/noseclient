@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.3.1",
+    "date": "2026-12-12",
+    "items": [
+      "Correcao do erro de arquivo em uso ao jogar (jogo ja aberto avisa em vez de dar erro)",
+      "Fast Render ligado no menu do OptiFine fica salvo ao reabrir",
+      "Fechou o Minecraft, o launcher fecha junto (nao fica mais na bandeja)"
+    ]
+  },
+  {
     "version": "1.3.0",
     "date": "2026-12-12",
     "items": [
