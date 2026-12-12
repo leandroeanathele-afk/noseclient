@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.10.0",
+    "date": "2026-12-12",
+    "items": [
+      "Hit Color novo no Shift direito: troca o vermelho do flash de dano pela cor que voce escolher (8 cores) com intensidade do flash; vem desligado, liga nas Options",
+      "Primeira abertura com config nova: so Armor HUD, Effects HUD e Keystrokes vem ligados; FPS, CPS, Ping e Coordenadas comecam desligados pra nao poluir a tela",
+      "Quem ja usa nao muda nada: sua config salva continua exatamente como voce deixou"
+    ]
+  },
+  {
     "version": "1.9.0",
     "date": "2026-12-12",
     "items": [

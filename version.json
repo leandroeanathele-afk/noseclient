@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
-  "sha256": "c8b7c10d7517548e4a5f7d960fc7b8b54b794c037ef8930a19fb11c1e7a23113",
-  "notes": "Keystrokes, Ping e Coordenadas: tres HUDs novos no Shift direito, tudo configuravel"
+  "version": "1.10.0",
+  "sha256": "41467ece580ebe4f343196dc6ac6ea53ce590db4cea9c7920b10ff3e58978d1d",
+  "notes": "Hit Color novo (cor do flash de dano) e primeira vez so com Armor, Effects e Keystrokes ligados"
 }
