@@ -1,5 +1,5 @@
 {
-  "version": "1.8.2",
-  "sha256": "e72ae78d4140165777fdc7178f568b6adeca29a0280252e20155271b63ebfbc8",
-  "notes": "Nome NoseClient com N e C maiusculos no launcher, menu Shift direito, autoclicker e tela inicial. Ponto lima e visual tinta/lima iguais."
+  "version": "1.9.0",
+  "sha256": "c8b7c10d7517548e4a5f7d960fc7b8b54b794c037ef8930a19fb11c1e7a23113",
+  "notes": "Keystrokes, Ping e Coordenadas: tres HUDs novos no Shift direito, tudo configuravel"
 }

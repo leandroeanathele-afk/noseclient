@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.9.0",
+    "date": "2026-12-12",
+    "items": [
+      "Keystrokes novo: W A S D + botoes do mouse + espaco na tela, tecla apertada acende em lima (mouse e espaco desligaveis nas Options)",
+      "Ping novo: pilula PING com o ping real do servidor em ms, rotulo desligavel",
+      "Coordenadas novas: X Y Z + direcao (N/NE/L...), direcao desligavel",
+      "Os tres com card proprio no Shift direito (aba HUD): fundo, tamanho, cor e posicao no Edit HUD layout, igual aos outros HUDs"
+    ]
+  },
+  {
     "version": "1.8.2",
     "date": "2026-12-12",
     "items": [
