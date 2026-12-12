@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
-  "sha256": "37a0f5364086a54a29f045a5ef7f6f538455c49a15412c16f9447038867bca52",
-  "notes": "Verificacao de atualizacao manual no rodape e diagnostico da checagem."
+  "version": "1.2.0",
+  "sha256": "901b50daad8e92c6c2b0adda35a805c1996ea2c9355bddda12f771e0eb0c6da5",
+  "notes": "Pasta .minecraft igual ao launcher original, seletor de versoes da pasta versions e visual novo mais clean."
 }
