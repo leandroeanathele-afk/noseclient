@@ -1,0 +1,27 @@
+[
+  {
+    "version": "1.1.0",
+    "date": "2026-12-12",
+    "items": [
+      "Novo visual clean preto/laranja no launcher e no Shift direito",
+      "Area de novidades no launcher mostrando o que mudou em cada versao"
+    ]
+  },
+  {
+    "version": "1.0.1",
+    "date": "2026-12-12",
+    "items": [
+      "Atualizacao automatica pelo repositorio do GitHub: o launcher avisa e atualiza sozinho, sem baixar tudo de novo"
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-12-12",
+    "items": [
+      "Primeira versao do NoseClient: launcher Minecraft 1.8.9 leve pra PC fraco e notebook",
+      "HUDs e modulos PvP configuraveis no Shift direito",
+      "Autoclicker em janela propria, so funciona com a janela aberta",
+      "Conta Offline e login Microsoft pelo navegador"
+    ]
+  }
+]
