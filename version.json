@@ -1,5 +1,5 @@
 {
-  "version": "1.7.1",
-  "sha256": "9c610fc3e3314f31c559385ab248d89df33580c98399af3589bcd79ad687035d",
-  "notes": "Enabled legivel no menu do Shift direito: faixa tinta com ponto e texto lima, sem sombra na fonte; pilulas ativas e Edit HUD layout em tinta com texto lima."
+  "version": "1.7.2",
+  "sha256": "88b0a1175b08d1b0a48fd50a3906a2626b03268837145d5bb744e3a7a7b16804",
+  "notes": "Armor e Effects de volta ao visual anterior: Armor sem a barrinha verde (icone + numero) e Effects com icone, nome e tempo embaixo, como era."
 }

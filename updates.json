@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.7.2",
+    "date": "2026-12-12",
+    "items": [
+      "Armor HUD de volta ao visual anterior: icone + numero, sem a barrinha verde",
+      "Effects HUD de volta: icone, nome da pocao e tempo embaixo, como era"
+    ]
+  },
+  {
     "version": "1.7.1",
     "date": "2026-12-12",
     "items": [
