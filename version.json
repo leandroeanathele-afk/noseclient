@@ -1,6 +1,6 @@
 {
-  "version": "1.16.3",
-  "sha256": "161653f14bfe4f14b1e47f040f09d8c859cb70dbfed6802e5c012d56f5eee67f",
+  "version": "1.16.4",
+  "sha256": "0d8f7321f4c055b7bc6dd1aaf167bb4f69dda8c5064b08ad1604b192702c120d",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Autoclicker: CPS nao passa mais do configurado ao virar o mouse pros lados (14 CPS ficava ate 20). O horario do proximo clique nao zera mais quando o cursor pisca fora do centro."
+  "notes": "Autoclicker: CPS exato de volta (14 bate 14) sem passar do configurado ao virar o mouse."
 }
