@@ -1,5 +1,5 @@
 {
-  "version": "1.13.3",
-  "sha256": "7dea9de1680a21e5ff73c7397e6f8d4f5d2768249531d3186934eb89a69e5aa0",
-  "notes": "Correcao do erro 'Cannot write to a closed TextWriter' no rodape ao fechar o Minecraft: o log do jogo nao fecha mais no meio das ultimas linhas. ModMacro/LiteLoader sem mudanca."
+  "version": "1.13.4",
+  "sha256": "011ff64a9d7e28b66bf859b0c465aac6da446a3578d6547db02868ed32f2474b",
+  "notes": "ModMacro corrigido de verdade: nao existe build dele pra 1.8.9 (a CraftLandia roda no cliente 1.8) e so trocar a versao crashava o jogo. Agora o launcher converte o ModMacro localmente no seu PC pra rodar no Forge 1.8.9, substituindo o arquivo que crashava. Fecha o Minecraft, atualiza, abre o launcher uma vez e joga: a tela de codigos do ModMacro entra no jogo. Se a conversao falhar, ele desativa o ModMacro com aviso em vez de crashar."
 }

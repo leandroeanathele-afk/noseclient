@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.13.4",
+    "date": "2026-12-13",
+    "items": [
+      "ModMacro corrigido de verdade: nao existe build oficial dele pra 1.8.9 (a CraftLandia roda esse mod no cliente 1.8) e so trocar a versao no arquivo crashava o jogo na abertura",
+      "Agora o launcher converte o ModMacro localmente no seu PC (nomes da 1.8 para os nomes do Forge 1.8.9), substituindo sozinho o arquivo que crashava, sem mexer nos seus codigos",
+      "Fecha o Minecraft por completo, atualiza o launcher, abre ele uma vez e depois joga: a tela de codigos do ModMacro entra no jogo",
+      "Se a conversao falhar por algum motivo, o launcher desativa o ModMacro com aviso em vermelho em vez de deixar o jogo crashar"
+    ]
+  },
+  {
     "version": "1.13.3",
     "date": "2026-12-13",
     "items": [
