@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.16.1",
+    "date": "2026-12-13",
+    "items": [
+      "Com o Minecraft aberto, o X do launcher agora minimiza pra bandeja de novo em vez de fechar tudo - o autoclicker continua rodando",
+      "Fechar de verdade so pelo Sair na bandeja ou fechando o jogo, que fecha o launcher junto como antes"
+    ]
+  },
+  {
     "version": "1.16.0",
     "date": "2026-12-13",
     "items": [

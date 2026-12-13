@@ -1,14 +1,12 @@
 {
-  "version": "1.16.0",
-  "sha256": "133659c4096bbf7e6f191ed44a32e687bc2c08478a9da2ca442cb6ef6bf537d9",
-  "payload": "bootstrapper",
+  "version": "1.16.1",
+  "sha256": "d33af530bd9c55dcfb5e20b11bc2471608c87b4145412a4963e4e7456d9538d9",
+  "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
     "NoseClient.exe.b64.part2",
     "NoseClient.exe.b64.part3",
-    "NoseClient.exe.b64.part4",
-    "NoseClient.exe.b64.part5",
-    "NoseClient.exe.b64.part6"
+    "NoseClient.exe.b64.part4"
   ],
-  "notes": "Atualizacao automatica de volta: o launcher vira um exe pequeno que baixa o componente da Microsoft sozinho uma vez (se precisar) e as proximas atualizacoes voltam a ser leves e automaticas. Titulo do jogo 'NoseClient 1.8.9' e Hit Color corrigido inclusos."
+  "notes": "Com o Minecraft aberto, clicar no X do launcher agora minimiza pra bandeja de novo em vez de fechar tudo: o autoclicker continua rodando. Fechar de verdade so pelo Sair na bandeja ou fechando o jogo."
 }
