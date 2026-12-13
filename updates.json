@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.16.2",
+    "date": "2026-12-13",
+    "items": [
+      "Tela de carregamento limpa nas cores do launcher: sai o logo Mojang no fundo branco, entra NoseClient no azul-tinta com ponto lima",
+      "Icone da janela e da barra de tarefas agora e a espada do NoseClient, nao o bloco de grama"
+    ]
+  },
+  {
     "version": "1.16.1",
     "date": "2026-12-13",
     "items": [

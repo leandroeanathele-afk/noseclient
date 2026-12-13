@@ -1,6 +1,6 @@
 {
-  "version": "1.16.1",
-  "sha256": "d33af530bd9c55dcfb5e20b11bc2471608c87b4145412a4963e4e7456d9538d9",
+  "version": "1.16.2",
+  "sha256": "703b2c3dbfca19832deee11d4ba23315313c012514b51b0fe348139ba9822607",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Com o Minecraft aberto, clicar no X do launcher agora minimiza pra bandeja de novo em vez de fechar tudo: o autoclicker continua rodando. Fechar de verdade so pelo Sair na bandeja ou fechando o jogo."
+  "notes": "Tela de carregamento limpa nas cores do launcher (sem o logo Mojang branco) e icone da janela/barra de tarefas com a espada do NoseClient em vez do bloco de grama."
 }
