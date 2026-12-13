@@ -1,5 +1,33 @@
 [
   {
+    "version": "1.16.0",
+    "date": "2026-12-13",
+    "items": [
+      "Atualizacao automatica de volta: o NoseClient vira um exe pequeno (1 MB) que, na primeira abertura, baixa sozinho o componente da Microsoft uma vez so se o PC nao tiver - sem voce baixar nada na mao",
+      "As proximas atualizacoes voltam a ser leves (menos de 1 MB) e automaticas pelo botao de atualizar, sem link manual",
+      "Titulo da janela do jogo 'NoseClient 1.8.9' na barra de tarefas e Hit Color corrigido com OptiFine e LiteLoader juntos",
+      "Java automatico por PC, ModMacro, OptiFine detectado ao baixar e suas configs/contas continuam iguais"
+    ]
+  },
+  {
+    "version": "1.15.2",
+    "date": "2026-12-13",
+    "items": [
+      "Titulo da janela do jogo agora e 'NoseClient 1.8.9' na barra de tarefas, em vez de 'Minecraft 1.8.9'",
+      "Hit Color corrigido: aplica tambem com OptiFine e LiteLoader juntos, a cor do flash de dano volta a funcionar",
+      "Launcher completo (sem baixar nada da Microsoft) e Java automatico por PC continuam iguais"
+    ]
+  },
+  {
+    "version": "1.15.1",
+    "date": "2026-12-13",
+    "items": [
+      "Launcher completo: abre em qualquer PC sem baixar o runtime da Microsoft (exe de 72 MB, baixar uma vez so, em partes automaticas)",
+      "Atualizacoes futuras baixam em partes automaticamente, sem voce fazer nada",
+      "Java automatico por PC, ModMacro e OptiFine detectado ao baixar continuam iguais"
+    ]
+  },
+  {
     "version": "1.15.0",
     "date": "2026-12-13",
     "items": [
