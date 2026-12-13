@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.15.0",
+    "date": "2026-12-13",
+    "items": [
+      "Etapa de transicao automatica: prepara o launcher pra baixar atualizacoes em partes",
+      "Na proxima abertura chega a versao completa, que abre em qualquer PC sem baixar nada da Microsoft",
+      "Java automatico por PC, ModMacro e OptiFine detectado ao baixar continuam iguais"
+    ]
+  },
+  {
     "version": "1.14.0",
     "date": "2026-12-13",
     "items": [

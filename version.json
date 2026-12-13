@@ -1,5 +1,5 @@
 {
-  "version": "1.14.0",
-  "sha256": "a2047365622ce4dc1086086c8ac66649abfdc8e09ae057adadd04f9c068788f0",
-  "notes": "Tudo mais automatico: o Java agora e escolhido sozinho por PC. Intel HD Graphics antiga (1a/2a geracao, tipo i5-460M) e detectada automaticamente e usa o Java 8u51 oficial da Mojang, baixado uma vez; PC normal continua no 8u212, sem toggle. OptiFine: assim que o jar termina de baixar na pasta Downloads, o launcher instala sozinho, sem precisar voltar pra janela nem clicar Detectar (o download continua no site oficial por licenca)."
+  "version": "1.15.0",
+  "sha256": "41abfd3e472b849cf693e5f10d9da62e203cdb9da802d546c9e9483f763f3987",
+  "notes": "Etapa automatica de transicao: prepara o launcher pra baixar em partes. Atualize, reabra e a versao completa (sem baixar nada da Microsoft) chega sozinha em seguida. Suas configs e contas ficam salvas."
 }
