@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.14.0",
+    "date": "2026-12-13",
+    "items": [
+      "Java automatico por PC, sem toggle: Intel HD Graphics antiga (1a/2a geracao) detectada sozinha usa o Java 8u51 oficial da Mojang, baixado uma vez; PC normal continua no 8u212",
+      "Crash 'Pixel format not accelerated' no log tambem faz o launcher trocar pro Java antigo sozinho na proxima abertura",
+      "OptiFine instala sozinho assim que o jar termina de baixar na pasta Downloads, sem voltar pra janela nem clicar Detectar (download continua no site oficial)",
+      "No notebook antigo e so atualizar e clicar JOGAR: o Java certo baixa e o jogo abre"
+    ]
+  },
+  {
     "version": "1.13.5",
     "date": "2026-12-13",
     "items": [

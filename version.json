@@ -1,5 +1,5 @@
 {
-  "version": "1.13.5",
-  "sha256": "5f4f7933fcca190b59e4e6a5091caf09826a41b0ca0766fa16b6ee332590397e",
-  "notes": "ModMacro sem crash: a conversao foi refeita completa depois do crash no late init (a API de desenho da 1.8 nao existe na 1.8.9). Mapa de nomes regenerado auditando todos os membros contra o Forge 1.8.9 + ponte de renderizacao, e o arquivo ja instalado no seu PC e reconvertido sozinho ao abrir o launcher, sem mexer nos seus codigos. Fecha o Minecraft por completo, atualiza, abre o launcher uma vez e joga: a tela de codigos do ModMacro entra no jogo. Se algo falhar, desmarcar 'Usar LiteLoader' volta ao normal."
+  "version": "1.14.0",
+  "sha256": "a2047365622ce4dc1086086c8ac66649abfdc8e09ae057adadd04f9c068788f0",
+  "notes": "Tudo mais automatico: o Java agora e escolhido sozinho por PC. Intel HD Graphics antiga (1a/2a geracao, tipo i5-460M) e detectada automaticamente e usa o Java 8u51 oficial da Mojang, baixado uma vez; PC normal continua no 8u212, sem toggle. OptiFine: assim que o jar termina de baixar na pasta Downloads, o launcher instala sozinho, sem precisar voltar pra janela nem clicar Detectar (o download continua no site oficial por licenca)."
 }
