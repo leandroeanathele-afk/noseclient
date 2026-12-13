@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.13.2",
+    "date": "2026-12-13",
+    "items": [
+      "ModMacro corrigido: ele vinha recusado no 1.8.9 ('Version not supported') porque nao existe build oficial do ModMacro pra 1.8.9, so pra 1.8",
+      "O launcher ajusta sozinho o arquivo ja instalado no seu PC (e qualquer download novo) pra carregar no 1.8.9, sem mexer nos seus codigos",
+      "Fecha o Minecraft por completo, atualiza o launcher, abre ele uma vez e depois joga: a tela de codigos do ModMacro entra no jogo",
+      "Se der erro, ele aparece em vermelho no status do LiteLoader: fecha o jogo e clica 'Baixar ModMacro' pra tentar de novo"
+    ]
+  },
+  {
     "version": "1.13.1",
     "date": "2026-12-13",
     "items": [

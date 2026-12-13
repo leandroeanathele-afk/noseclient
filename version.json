@@ -1,5 +1,5 @@
 {
-  "version": "1.13.1",
-  "sha256": "795e83cb35d4b0a3c06ff3e6d6f1c56d1c8e355412b2136ded10754435e24746",
-  "notes": "LiteLoader + ModMacro automaticos: com 'Usar LiteLoader' ligado, o launcher baixa os dois sozinho das fontes oficiais do autor e instala em mods/1.8.9, sem baixar de novo se ja instalado"
+  "version": "1.13.2",
+  "sha256": "1a27dd5d7ebb0e04c33539ebdaa307fd3b1fb17f02a7405f03fa8fb413118e7f",
+  "notes": "ModMacro corrigido no 1.8.9: nao existe build oficial pra 1.8.9, entao o launcher ajusta o arquivo ja baixado e ele carrega (sem 'Version not supported'). Fecha o Minecraft, atualiza, abre o launcher e joga."
 }
