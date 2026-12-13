@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.13.3",
+    "date": "2026-12-13",
+    "items": [
+      "Corrigido o erro 'Cannot write to a closed TextWriter' que aparecia no rodape ao fechar o Minecraft",
+      "Era o log do jogo fechando antes das ultimas linhas chegarem; agora ele fecha com seguranca e erro de log nunca aparece na tela",
+      "ModMacro e LiteLoader continuam iguais: 'ModMacro instalado' e a tela de codigos no jogo"
+    ]
+  },
+  {
     "version": "1.13.2",
     "date": "2026-12-13",
     "items": [

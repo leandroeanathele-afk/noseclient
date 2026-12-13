@@ -1,5 +1,5 @@
 {
-  "version": "1.13.2",
-  "sha256": "1a27dd5d7ebb0e04c33539ebdaa307fd3b1fb17f02a7405f03fa8fb413118e7f",
-  "notes": "ModMacro corrigido no 1.8.9: nao existe build oficial pra 1.8.9, entao o launcher ajusta o arquivo ja baixado e ele carrega (sem 'Version not supported'). Fecha o Minecraft, atualiza, abre o launcher e joga."
+  "version": "1.13.3",
+  "sha256": "7dea9de1680a21e5ff73c7397e6f8d4f5d2768249531d3186934eb89a69e5aa0",
+  "notes": "Correcao do erro 'Cannot write to a closed TextWriter' no rodape ao fechar o Minecraft: o log do jogo nao fecha mais no meio das ultimas linhas. ModMacro/LiteLoader sem mudanca."
 }
