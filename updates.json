@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.13.5",
+    "date": "2026-12-13",
+    "items": [
+      "ModMacro sem crash: a versao anterior carregava o mod mas crashava no late init (a API de desenho da 1.8 foi removida na 1.8.9)",
+      "Conversao refeita completa: mapa de nomes regenerado auditando todos os membros contra o Forge 1.8.9, ponte de renderizacao 1.8 e reparo do arquivo ja instalado",
+      "Fecha o Minecraft por completo, atualiza o launcher, abre ele uma vez (reconverte sozinho) e depois joga: a tela de codigos do ModMacro entra no jogo",
+      "Se algo falhar, desmarcar 'Usar LiteLoader' volta ao normal e manda o log"
+    ]
+  },
+  {
     "version": "1.13.4",
     "date": "2026-12-13",
     "items": [

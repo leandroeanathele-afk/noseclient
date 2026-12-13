@@ -1,5 +1,5 @@
 {
-  "version": "1.13.4",
-  "sha256": "011ff64a9d7e28b66bf859b0c465aac6da446a3578d6547db02868ed32f2474b",
-  "notes": "ModMacro corrigido de verdade: nao existe build dele pra 1.8.9 (a CraftLandia roda no cliente 1.8) e so trocar a versao crashava o jogo. Agora o launcher converte o ModMacro localmente no seu PC pra rodar no Forge 1.8.9, substituindo o arquivo que crashava. Fecha o Minecraft, atualiza, abre o launcher uma vez e joga: a tela de codigos do ModMacro entra no jogo. Se a conversao falhar, ele desativa o ModMacro com aviso em vez de crashar."
+  "version": "1.13.5",
+  "sha256": "5f4f7933fcca190b59e4e6a5091caf09826a41b0ca0766fa16b6ee332590397e",
+  "notes": "ModMacro sem crash: a conversao foi refeita completa depois do crash no late init (a API de desenho da 1.8 nao existe na 1.8.9). Mapa de nomes regenerado auditando todos os membros contra o Forge 1.8.9 + ponte de renderizacao, e o arquivo ja instalado no seu PC e reconvertido sozinho ao abrir o launcher, sem mexer nos seus codigos. Fecha o Minecraft por completo, atualiza, abre o launcher uma vez e joga: a tela de codigos do ModMacro entra no jogo. Se algo falhar, desmarcar 'Usar LiteLoader' volta ao normal."
 }
