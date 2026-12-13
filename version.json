@@ -1,5 +1,5 @@
 {
-  "version": "1.13.0",
-  "sha256": "f2fc7228b8bdb7427c6cb49a5e119ffd65854d4241c8014a132c616a80b81b33",
-  "notes": "Suporte a LiteLoader + mods .litemod (ex.: MacroKey da CraftLandia): baixe o LiteLoader 1.8.9 e o .litemod, o launcher detecta em Downloads e instala sozinho"
+  "version": "1.13.1",
+  "sha256": "795e83cb35d4b0a3c06ff3e6d6f1c56d1c8e355412b2136ded10754435e24746",
+  "notes": "LiteLoader + ModMacro automaticos: com 'Usar LiteLoader' ligado, o launcher baixa os dois sozinho das fontes oficiais do autor e instala em mods/1.8.9, sem baixar de novo se ja instalado"
 }

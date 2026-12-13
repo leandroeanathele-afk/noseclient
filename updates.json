@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.13.1",
+    "date": "2026-12-13",
+    "items": [
+      "ModMacro automatico: com 'Usar LiteLoader' ligado, LiteLoader 1.8.9 e ModMacro baixam sozinhos das fontes oficiais do autor e instalam em mods/1.8.9",
+      "Botao 'Baixar ModMacro' no launcher pra baixar na hora; ja instalado nao baixa de novo, erro de download aparece no status",
+      "Nada embutido no launcher: baixa direto do servidor oficial pro seu PC, igual voce baixaria no navegador",
+      "Fecha o Minecraft por completo antes de atualizar/reabrir, senao o mod antigo continua carregado"
+    ]
+  },
+  {
     "version": "1.13.0",
     "date": "2026-12-12",
     "items": [
