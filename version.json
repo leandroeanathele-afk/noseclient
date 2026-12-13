@@ -1,6 +1,6 @@
 {
-  "version": "1.16.2",
-  "sha256": "703b2c3dbfca19832deee11d4ba23315313c012514b51b0fe348139ba9822607",
+  "version": "1.16.3",
+  "sha256": "161653f14bfe4f14b1e47f040f09d8c859cb70dbfed6802e5c012d56f5eee67f",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Tela de carregamento limpa nas cores do launcher (sem o logo Mojang branco) e icone da janela/barra de tarefas com a espada do NoseClient em vez do bloco de grama."
+  "notes": "Autoclicker: CPS nao passa mais do configurado ao virar o mouse pros lados (14 CPS ficava ate 20). O horario do proximo clique nao zera mais quando o cursor pisca fora do centro."
 }
