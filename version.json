@@ -1,6 +1,6 @@
 {
-  "version": "1.17.6",
-  "sha256": "6b7193aaf6153febae8e73a4276e311d8887fe5d48279efff10580abe2f8a12e",
+  "version": "1.17.7",
+  "sha256": "af2fc1a28515d4ed59f7b3938936d9e505ee0c11ce913e53b6e03b3799b535d0",
   "payload": "bootstrapper",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -9,5 +9,5 @@
     "NoseClient.exe.b64.part4",
     "NoseClient.exe.b64.part5"
   ],
-  "notes": "Autoclicker no visual do menu principal: logo N verde e NoseClient no topo. Icone N verde em tudo: exe, janela do launcher e do autoclicker, bandeja e janela do jogo (saiu a espada)."
+  "notes": "Autoclicker no visual do menu principal: logo N verde e NoseClient junto no topo. Icone N verde em tudo: exe, janela do launcher e do autoclicker, bandeja e janela do jogo (saiu a espada)."
 }
