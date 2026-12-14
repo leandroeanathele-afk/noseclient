@@ -1,6 +1,6 @@
 {
-  "version": "1.16.4",
-  "sha256": "0d8f7321f4c055b7bc6dd1aaf167bb4f69dda8c5064b08ad1604b192702c120d",
+  "version": "1.17.0",
+  "sha256": "6065927a2614b7e6426111e1592dcbd29968b784ed034ef5020769d8787acb47",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Autoclicker: CPS exato de volta (14 bate 14) sem passar do configurado ao virar o mouse."
+  "notes": "Nova interface do launcher: tres colunas no preto-esverdeado com lima vivo, personagem no centro, conta/autoclicker/novidades a esquerda e desempenho a direita. Todas as funcoes continuam iguais (versoes, LiteLoader/ModMacro, OptiFine, conta Microsoft)."
 }

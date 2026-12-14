@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.17.0",
+    "date": "2026-12-14",
+    "items": [
+      "Nova interface do launcher: tres colunas no preto-esverdeado com lima vivo, igual ao desenho que voce mandou",
+      "Seu personagem no centro com o nick, botao Jogar gigante e seletor de versao logo acima",
+      "Conta, autoclicker e novidades a esquerda; desempenho, OptiFine, LiteLoader/ModMacro e Instalar versao a direita",
+      "Client ID Microsoft fica na engrenagem do topo; suas configs, conta e RAM continuam salvas como estavam"
+    ]
+  },
+  {
     "version": "1.16.4",
     "date": "2026-12-13",
     "items": [
