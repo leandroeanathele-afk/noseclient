@@ -1,6 +1,6 @@
 {
-  "version": "1.18.6",
-  "sha256": "4e33732e9223588ac92e8a1d8b1e77521896b4173ba71c1d1606c3c510f26a88",
+  "version": "1.18.7",
+  "sha256": "70435e09d30d57a56236424c9bb1f428b6506727898fc6af78c628442d5f473a",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Diagnostico da oscilacao de FPS: joga 1 minuto no lugar que oscila e o log (noseclient-game.log) grava a cada 10s FPS medio/minimo, pior frame, GC, memoria e modulos ligados, pra achar a causa com dados em vez de chute. Fecha o Minecraft antes de atualizar."
+  "notes": "Chunk Updates estava voltando pro maximo (5) ao aplicar perfil salvo antigo, anulando a correcao da v1.18.5. Agora baixa pra 2 de verdade, com o dinamico do OptiFine ligado, e perfil antigo nao desfaz mais. Fecha o Minecraft antes de atualizar."
 }

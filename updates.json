@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.18.7",
+    "date": "2026-12-14",
+    "items": [
+      "Chunk Updates agora baixa pra 2 de verdade: perfil salvo antigo restaurava o maximo (5) e anulava a correcao anterior",
+      "Com o modo dinamico do OptiFine ligado, o FPS para de oscilar a cada rebuild de chunk",
+      "Diagnostico no log continua, pra confirmar chunkUpdates=2 nas linhas diag",
+      "Fecha o Minecraft antes de atualizar pra o mod novo carregar"
+    ]
+  },
+  {
     "version": "1.18.6",
     "date": "2026-12-14",
     "items": [
