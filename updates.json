@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.3",
+    "date": "2026-12-14",
+    "items": [
+      "FPS liso de volta: heap no tamanho cheio da RAM escolhida, sem expandir e travar durante o jogo",
+      "Abertura otimizada mantida: caches de assets/natives/Java e tela NoseClient continuam",
+      "Fecha o Minecraft antes de atualizar pra o mod novo carregar"
+    ]
+  },
+  {
     "version": "1.18.2",
     "date": "2026-12-14",
     "items": [

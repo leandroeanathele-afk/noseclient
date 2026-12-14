@@ -1,6 +1,6 @@
 {
-  "version": "1.18.2",
-  "sha256": "fafac804c49f51308f61643f4e35bb5cf64586d0c28391e7b516f4f016d23e2f",
+  "version": "1.18.3",
+  "sha256": "c6dd4f5a5595cd6458efbd74c2bd65b5101cdbe5ada56e40c72e86ff0371c884",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Abertura mais rapida mantendo a tela NoseClient: Jogar nao reescaneia Downloads/mods/assets/natives/Java toda vez (caches com carimbo), heap inicial menor pra JVM subir leve em PC fraco e tempos de abertura gravados no log do jogo. Fecha o Minecraft antes de atualizar."
+  "notes": "FPS liso de volta: o heap volta ao tamanho cheio da RAM escolhida (o heap inicial menor da v1.18.2 expandia durante o jogo e lagava o FPS), mantendo a abertura otimizada com caches. Fecha o Minecraft antes de atualizar."
 }
