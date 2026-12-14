@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.18.0",
+    "date": "2026-12-14",
+    "items": [
+      "Perfil nao aplica mais sozinho ao abrir: so no clique, com confirmacao, e sua config fica intacta",
+      "Salvar perfil personalizado no Shift direito: nomeia, aplica e exclui quando quiser",
+      "Cor livre nos HUDs e modulos: Personalizada no final das cores abre seletor de qualquer cor",
+      "Fecha o Minecraft antes de atualizar pra o mod novo carregar"
+    ]
+  },
+  {
     "version": "1.17.9",
     "date": "2026-12-14",
     "items": [
