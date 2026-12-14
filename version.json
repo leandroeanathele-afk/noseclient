@@ -1,6 +1,6 @@
 {
-  "version": "1.17.0",
-  "sha256": "6065927a2614b7e6426111e1592dcbd29968b784ed034ef5020769d8787acb47",
+  "version": "1.17.1",
+  "sha256": "b92283134ad77890bf8dbd134c5438e865633247add6fbaee7e7fcb866431f25",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Nova interface do launcher: tres colunas no preto-esverdeado com lima vivo, personagem no centro, conta/autoclicker/novidades a esquerda e desempenho a direita. Todas as funcoes continuam iguais (versoes, LiteLoader/ModMacro, OptiFine, conta Microsoft)."
+  "notes": "O boneco do launcher agora puxa a skin e a capa do nick, no offline e no online, e gira 360 arrastando com o mouse."
 }
