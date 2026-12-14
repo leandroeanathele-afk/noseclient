@@ -1,6 +1,6 @@
 {
-  "version": "1.17.1",
-  "sha256": "b92283134ad77890bf8dbd134c5438e865633247add6fbaee7e7fcb866431f25",
+  "version": "1.17.2",
+  "sha256": "f9ac8117986a3f8c49b3cecb47be0f5ed43e40f72d471e6e3de6b3c44328443f",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "O boneco do launcher agora puxa a skin e a capa do nick, no offline e no online, e gira 360 arrastando com o mouse."
+  "notes": "Boneco do launcher agora e 3D de verdade: caixas com a textura da skin e da capa, girando 360 ao arrastar, sem efeito folha de papel."
 }
