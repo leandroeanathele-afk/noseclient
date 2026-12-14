@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.18.1",
+    "date": "2026-12-14",
+    "items": [
+      "FPS de volta: Smooth FPS desligado (ele segurava o FPS em 120-140) e Chunk Updates no maximo, corrigido sozinho ao abrir",
+      "Perfil nao reescreve mais a config do OptiFine (custom fonts/colors/items ficam como voce deixou)",
+      "Abertura mais leve: deteccao de LiteLoader/ModMacro com cache e leitura de log enxuta",
+      "Fecha o Minecraft antes de atualizar pra o mod novo carregar"
+    ]
+  },
+  {
     "version": "1.18.0",
     "date": "2026-12-14",
     "items": [

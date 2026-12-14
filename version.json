@@ -1,6 +1,6 @@
 {
-  "version": "1.18.0",
-  "sha256": "1a6d10d60b427fc7b3b534bdc3a913a6d08f1c0010195620068b2cd712cb3c3a",
+  "version": "1.18.1",
+  "sha256": "c207d2530f87e9f2a0089293ba4f5b1a1252aef8f9b0bbb5539b11703e5a7d50",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Perfil nao aplica mais sozinho: so no clique com confirmacao, sua config fica intacta ao abrir. Botao Salvar perfil no Shift direito guarda seu conjunto com nome, da pra aplicar e excluir. Cor livre nos HUDs: alem das 8 cores prontas, Personalizada abre seletor de qualquer cor. Fecha o Minecraft antes de atualizar."
+  "notes": "FPS de volta: o perfil PVP/BEDWARS tinha ligado o Smooth FPS e baixado o Chunk Updates por cima da sua config, segurando o FPS em 120-140. Agora Smooth FPS fica desligado, Chunk Updates no maximo, perfil nao reescreve mais a config do OptiFine e a abertura ficou mais leve. Fecha o Minecraft antes de atualizar."
 }
