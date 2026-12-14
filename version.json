@@ -1,6 +1,6 @@
 {
-  "version": "1.18.7",
-  "sha256": "70435e09d30d57a56236424c9bb1f428b6506727898fc6af78c628442d5f473a",
+  "version": "1.18.8",
+  "sha256": "3f29ab9243634cb1c6bc74541dead2b77de744e4424b1922f84d0c533cc8e5b7",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Chunk Updates estava voltando pro maximo (5) ao aplicar perfil salvo antigo, anulando a correcao da v1.18.5. Agora baixa pra 2 de verdade, com o dinamico do OptiFine ligado, e perfil antigo nao desfaz mais. Fecha o Minecraft antes de atualizar."
+  "notes": "Servidor agora enxerga a marca do cliente como NoseClient (antes era fml,forge). Fecha o Minecraft antes de atualizar."
 }
