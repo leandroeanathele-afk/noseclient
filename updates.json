@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.18.4",
+    "date": "2026-12-14",
+    "items": [
+      "Reparo de FPS: Intel UHD nao cai mais no Java antigo 8u51 (deteccao confundia UHD com HD velha), volta pro Java 8u212 rapido",
+      "Chaves pesadas que o perfil deixou no OptiFine (custom entity models, random entities, AA/AF/mipmap fancy) limpas uma vez so ao abrir",
+      "Smooth FPS desligado e Chunk Updates no maximo garantidos de novo, sem mexer no resto da tua config",
+      "Fecha o Minecraft antes de atualizar pra o mod novo carregar"
+    ]
+  },
+  {
     "version": "1.18.3",
     "date": "2026-12-14",
     "items": [

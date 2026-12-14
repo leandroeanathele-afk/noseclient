@@ -1,6 +1,6 @@
 {
-  "version": "1.18.3",
-  "sha256": "c6dd4f5a5595cd6458efbd74c2bd65b5101cdbe5ada56e40c72e86ff0371c884",
+  "version": "1.18.4",
+  "sha256": "e8eacbb5ad3be73c1fae8a5e61c13cb59f260644865dd7e46e1e63d7065d0eb1",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "FPS liso de volta: o heap volta ao tamanho cheio da RAM escolhida (o heap inicial menor da v1.18.2 expandia durante o jogo e lagava o FPS), mantendo a abertura otimizada com caches. Fecha o Minecraft antes de atualizar."
+  "notes": "Reparo de FPS: o notebook com Intel UHD nao cai mais no Java antigo 8u51 (a deteccao confundia UHD com HD de 1a geracao) e volta pro 8u212; as chaves pesadas que o perfil deixou no OptiFine sao limpas uma vez so ao abrir o jogo. Fecha o Minecraft antes de atualizar."
 }
