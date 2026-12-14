@@ -1,6 +1,6 @@
 {
-  "version": "1.17.3",
-  "sha256": "b2f010c779f99bcffd4f3f6e9efa6c882968ee42faed30d655469ace3b4c9cc8",
+  "version": "1.17.4",
+  "sha256": "83bdbb1d4e365c35b039a14c8df5cd96c5cad5d17936c991c0e173f018b8c2ab",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Boneco 3D nao pisca mais ao girar: desenho suave arrastando com o mouse."
+  "notes": "Boneco gira pra qualquer lado: arrasta pra cima e pra baixo tambem, alem de girar em volta."
 }
