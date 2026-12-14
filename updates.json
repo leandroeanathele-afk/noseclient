@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.18.2",
+    "date": "2026-12-14",
+    "items": [
+      "Abertura mais rapida mantendo a tela NoseClient: cortado o trabalho repetido antes do jogo abrir",
+      "Jogar nao reescaneia Downloads, mods, assets, natives e Java toda vez (caches com carimbo)",
+      "JVM sobe com heap inicial menor (1G) e expande conforme o uso: menos peso na abertura em PC fraco",
+      "Tempos de abertura gravados no noseclient-game.log (clique, processo, coremod, init e menu)",
+      "Fecha o Minecraft antes de atualizar pra o mod novo carregar"
+    ]
+  },
+  {
     "version": "1.18.1",
     "date": "2026-12-14",
     "items": [
