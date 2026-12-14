@@ -1,5 +1,12 @@
 [
   {
+    "version": "1.17.5",
+    "date": "2026-12-14",
+    "items": [
+      "Removido o selo PvP ao lado do seletor de versao: seletor ficou mais largo e o botao de atualizar a lista foi pro lugar dele."
+    ]
+  },
+  {
     "version": "1.17.4",
     "date": "2026-12-14",
     "items": [

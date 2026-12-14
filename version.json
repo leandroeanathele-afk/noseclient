@@ -1,6 +1,6 @@
 {
-  "version": "1.17.4",
-  "sha256": "83bdbb1d4e365c35b039a14c8df5cd96c5cad5d17936c991c0e173f018b8c2ab",
+  "version": "1.17.5",
+  "sha256": "cf2d8700902191891c69654bf70264f90adcdb8b8cb08c4f99bbe2838a9a97e0",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Boneco gira pra qualquer lado: arrasta pra cima e pra baixo tambem, alem de girar em volta."
+  "notes": "Removido o selo PvP ao lado do seletor de versao: seletor ficou mais largo e o botao de atualizar a lista foi pro lugar dele."
 }
