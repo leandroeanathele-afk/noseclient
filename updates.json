@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.6",
+    "date": "2026-12-14",
+    "items": [
+      "Diagnostico da oscilacao de FPS embutido: a cada 10s em jogo o log grava FPS medio/minimo, pior frame, GC, memoria e modulos ligados",
+      "Joga 1 minuto no lugar que oscila e manda o noseclient-game.log pra gente ver o ciclo com dados",
+      "Fecha o Minecraft antes de atualizar pra o mod novo carregar"
+    ]
+  },
+  {
     "version": "1.18.5",
     "date": "2026-12-14",
     "items": [
