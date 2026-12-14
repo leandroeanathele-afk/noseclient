@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.18.5",
+    "date": "2026-12-14",
+    "items": [
+      "FPS sem oscilar: Chunk Updates sai do maximo (sem limite) pra 2, com o modo dinamico do OptiFine ligado",
+      "Era o rebuild de chunk sem limite que fazia cair de 200 pra 100 no mesmo lugar",
+      "Correcao unica ao abrir; pra subir de novo e so mexer nas OPTIONS do Performance",
+      "Fecha o Minecraft antes de atualizar pra o mod novo carregar"
+    ]
+  },
+  {
     "version": "1.18.4",
     "date": "2026-12-14",
     "items": [
