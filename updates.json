@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.11",
+    "date": "2026-12-14",
+    "items": [
+      "Macro funciona sem ligar o autoclick: Auto Capiroto e Auto Rod valem com a janela aberta, mesmo Desligado",
+      "Sprint nao falha mais bloqueando com a espada: pausa limpo no bloqueio e volta liso ao soltar",
+      "Protecao continua: digitando no chat ou no inventario a tecla da macro nao dispara"
+    ]
+  },
+  {
     "version": "1.18.10",
     "date": "2026-12-14",
     "items": [
