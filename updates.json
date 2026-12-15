@@ -1,5 +1,15 @@
 [
   {
+    "version": "1.18.16",
+    "date": "2026-12-14",
+    "items": [
+      "Auto Capiroto com prioridade: nada nosso interrompe o comer dela",
+      "Clique, tap, blockhit, strafe, rod e sprint pausam comendo e voltam sozinhos",
+      "Timer vencendo no rod/bloqueio entra na fila e come em seguida, sem se perder",
+      "Abriu inventario/chat ou deu alt-tab no meio: ela aguarda e refaz ao fechar, sem fechar tua tela"
+    ]
+  },
+  {
     "version": "1.18.15",
     "date": "2026-12-14",
     "items": [

@@ -1,6 +1,6 @@
 {
-  "version": "1.18.15",
-  "sha256": "dca8f419ec984faece7a7e6e1b76e44a4c025da1c0ae6869584d80a7c5677574",
+  "version": "1.18.16",
+  "sha256": "cc690a8324f681d426d993f7b9e89721afe23e16931a2dd4ae93100db032390b",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Sprint volta a correr depois de cruzar a espada: o W-Tap soltava o W bloqueando e o reaperto era barrado, entao o boneco parava de correr mesmo segurando o W. Agora bloqueando o tap pula inteiro e o W nunca solta."
+  "notes": "Auto Capiroto com prioridade: nada nosso interrompe o comer (clique, tap, blockhit, strafe, rod e sprint pausam e voltam sozinhos), timer vencendo durante rod/bloqueio entra na fila e come em seguida, e se abrir inventario/chat ou der alt-tab no meio ela volta pra pendente e refaz a sequencia ao fechar, sem fechar tua tela nem perder a vez."
 }
