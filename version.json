@@ -1,6 +1,6 @@
 {
-  "version": "1.18.12",
-  "sha256": "f07237c6e06d21a497db2f57bc6d477ca6cbf1746d324386cdd573d24c295257",
+  "version": "1.18.13",
+  "sha256": "2931cea3826cd30ca42463214b131dd16fd3a538852c1863556c7fc7bf72a75c",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Auto Capiroto come de verdade (botao direito da macro nao era mais barrado com o autoclick desligado) e o CPS nunca passa do configurado: sem rajada depois de pausa e clique fisico entra na conta."
+  "notes": "Capiroto come mesmo com inventario aberto (fecha a tela e come; no chat espera fechar sem apagar a mensagem) e o sprint volta de verdade depois de clicar com o botao direito bloqueando com a espada."
 }

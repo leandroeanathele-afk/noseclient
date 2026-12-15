@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.13",
+    "date": "2026-12-14",
+    "items": [
+      "Capiroto come mesmo com inventario aberto: fecha a tela e come; no chat espera fechar",
+      "Sprint volta depois do clique direito: nao para mais de correr ao soltar o bloqueio",
+      "Timer da capiroto nao se perde com tela aberta nem dispara duas vezes"
+    ]
+  },
+  {
     "version": "1.18.12",
     "date": "2026-12-14",
     "items": [
