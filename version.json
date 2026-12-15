@@ -1,6 +1,6 @@
 {
-  "version": "1.18.16",
-  "sha256": "cc690a8324f681d426d993f7b9e89721afe23e16931a2dd4ae93100db032390b",
+  "version": "1.18.17",
+  "sha256": "7a5fb3a5ced3c79cfdb80d564efcd40b0c1220e98c33c984804d894e99494a67",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Auto Capiroto com prioridade: nada nosso interrompe o comer (clique, tap, blockhit, strafe, rod e sprint pausam e voltam sozinhos), timer vencendo durante rod/bloqueio entra na fila e come em seguida, e se abrir inventario/chat ou der alt-tab no meio ela volta pra pendente e refaz a sequencia ao fechar, sem fechar tua tela nem perder a vez."
+  "notes": "Conta Microsoft logada agora mostra \"Logado\" no lugar do botao Entrar / trocar conta; trocar de conta e clicar em Sair e entrar em outra. Sem conta logada o botao volta a ser Entrar, e se a renovacao da sessao falhar ele nao mostra logado falso."
 }

@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.17",
+    "date": "2026-12-15",
+    "items": [
+      "Conta Microsoft logada agora mostra Logado no lugar do botao de entrar",
+      "Trocar de conta: clicar em Sair e entrar em outra",
+      "Sem conta logada o botao volta a ser Entrar; sessao que nao renova nao mostra logado falso"
+    ]
+  },
+  {
     "version": "1.18.16",
     "date": "2026-12-14",
     "items": [
