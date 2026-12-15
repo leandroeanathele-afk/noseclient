@@ -1,6 +1,6 @@
 {
-  "version": "1.18.9",
-  "sha256": "9d1b56bc2882676355905b8f505974b4e1e3bc00a583769e4424bb4c52cac470",
+  "version": "1.18.10",
+  "sha256": "d057d3efeaca7440b5517c88f6258c618899868c8d4109c11e054166ca17fcd9",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Auto Capiroto de volta e Auto Sprint sem piscar: tecla da macro nao se perde virando o mouse e o sprint nao solta a cada piscada do cursor."
+  "notes": "Macro funciona sem ligar o autoclick: Auto Capiroto e Auto Rod valem com a janela do autoclicker aberta, mesmo com o toggle desligado. Clique e PvP continuam so com o toggle ligado."
 }

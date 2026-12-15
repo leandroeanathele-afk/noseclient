@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.10",
+    "date": "2026-12-14",
+    "items": [
+      "Macro funciona sem ligar o autoclick: Auto Capiroto e Auto Rod valem com a janela aberta, mesmo Desligado",
+      "Protecao continua: digitando no chat ou no inventario a tecla da macro nao dispara",
+      "Clique automatico e PvP continuam so com o toggle ligado"
+    ]
+  },
+  {
     "version": "1.18.9",
     "date": "2026-12-14",
     "items": [
