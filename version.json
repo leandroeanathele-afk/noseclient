@@ -1,6 +1,6 @@
 {
-  "version": "1.18.11",
-  "sha256": "202d60081f76b82116ea155f98dea85e180828f7824ac067637dbd36d7c82cde",
+  "version": "1.18.12",
+  "sha256": "f07237c6e06d21a497db2f57bc6d477ca6cbf1746d324386cdd573d24c295257",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Macro funciona sem ligar o autoclick e sprint nao falha mais bloqueando com a espada: Auto Capiroto e Auto Rod valem com a janela aberta mesmo Desligado, e o Auto Sprint pausa limpo durante o bloqueio e volta liso ao soltar."
+  "notes": "Auto Capiroto come de verdade (botao direito da macro nao era mais barrado com o autoclick desligado) e o CPS nunca passa do configurado: sem rajada depois de pausa e clique fisico entra na conta."
 }
