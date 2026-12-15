@@ -1,6 +1,6 @@
 {
-  "version": "1.18.14",
-  "sha256": "7396295f267bbc8c535fc3fcf492fb26ece57909ff0c9d748c2bf75113942010",
+  "version": "1.18.15",
+  "sha256": "dca8f419ec984faece7a7e6e1b76e44a4c025da1c0ae6869584d80a7c5677574",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Capiroto nao fecha mais teu inventario nem o chat: com tela aberta ela fica aguardando e come assim que fechar, sem risco de perder peca trocando de set."
+  "notes": "Sprint volta a correr depois de cruzar a espada: o W-Tap soltava o W bloqueando e o reaperto era barrado, entao o boneco parava de correr mesmo segurando o W. Agora bloqueando o tap pula inteiro e o W nunca solta."
 }

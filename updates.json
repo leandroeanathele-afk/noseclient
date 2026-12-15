@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.15",
+    "date": "2026-12-14",
+    "items": [
+      "Sprint volta a correr depois de cruzar a espada, sem parar com o W segurado",
+      "Causa era o W-Tap soltando o W bloqueando e o reaperto sendo barrado",
+      "Bloqueando o tap pula inteiro; soltou o bloqueio, sprint e tap voltam na hora"
+    ]
+  },
+  {
     "version": "1.18.14",
     "date": "2026-12-14",
     "items": [
