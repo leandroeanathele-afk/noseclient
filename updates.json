@@ -1,5 +1,14 @@
 [
   {
+    "version": "1.18.14",
+    "date": "2026-12-14",
+    "items": [
+      "Capiroto nao fecha mais teu inventario: com tela aberta ela aguarda e come ao fechar",
+      "Vale pro chat tambem: timer vencendo com chat aberto come ao fechar, sem apagar mensagem",
+      "Janela do autoclicker mostra aguardando fechar a tela enquanto ela espera"
+    ]
+  },
+  {
     "version": "1.18.13",
     "date": "2026-12-14",
     "items": [

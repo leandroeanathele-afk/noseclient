@@ -1,6 +1,6 @@
 {
-  "version": "1.18.13",
-  "sha256": "2931cea3826cd30ca42463214b131dd16fd3a538852c1863556c7fc7bf72a75c",
+  "version": "1.18.14",
+  "sha256": "7396295f267bbc8c535fc3fcf492fb26ece57909ff0c9d748c2bf75113942010",
   "payload": "app",
   "parts": [
     "NoseClient.exe.b64.part1",
@@ -8,5 +8,5 @@
     "NoseClient.exe.b64.part3",
     "NoseClient.exe.b64.part4"
   ],
-  "notes": "Capiroto come mesmo com inventario aberto (fecha a tela e come; no chat espera fechar sem apagar a mensagem) e o sprint volta de verdade depois de clicar com o botao direito bloqueando com a espada."
+  "notes": "Capiroto nao fecha mais teu inventario nem o chat: com tela aberta ela fica aguardando e come assim que fechar, sem risco de perder peca trocando de set."
 }
